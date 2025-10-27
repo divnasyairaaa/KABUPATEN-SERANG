@@ -1,66 +1,100 @@
 <!DOCTYPE html>
+<!-- Menentukan tipe dokumen HTML5 -->
 <html lang="id">
+<!-- Menandakan bahasa dokumen adalah Bahasa Indonesia -->
+
 <head>
   <meta charset="UTF-8">
+  <!-- Mengatur encoding karakter agar teks tampil dengan benar -->
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Membuat tampilan web responsif di perangkat mobile -->
+
   <title>Sistem Informasi Statistik Kabupaten Serang</title>
+  <!-- Judul halaman yang tampil di tab browser -->
+
   <style>
+    /* Bagian CSS internal untuk mengatur tampilan halaman */
     body {
       font-family: Arial, sans-serif;
       background-color: #ffffff;
       margin: 0;
       padding: 0;
     }
+
+    /* Bagian header (judul dan logo) */
     header {
       text-align: center;
       padding: 20px;
       border-bottom: 3px solid #b22222;
     }
+
     header img {
       width: 100px;
       height: auto;
     }
+
+    /* Gaya untuk judul utama */
     h1 {
       margin: 5px 0;
       color: #000;
       font-size: 22px;
     }
+
+    /* Gaya untuk subjudul */
     h2 {
       margin: 0;
       color: #444;
       font-size: 18px;
     }
+
+    /* Container utama berisi sidebar dan konten */
     .container {
       display: flex;
       margin: 20px;
     }
+
+    /* Sidebar di sebelah kiri */
     .sidebar {
       width: 25%;
       padding: 10px;
       font-weight: bold;
       color: #333;
     }
+
+    /* Area konten utama di sebelah kanan */
     .content {
       width: 75%;
     }
+
+    /* Gaya untuk tabel data */
     table {
       width: 100%;
       border-collapse: collapse;
       font-size: 14px;
     }
-    th, td {
+
+    /* Gaya untuk setiap sel tabel */
+    th,
+    td {
       border: 1px solid #333;
       padding: 8px;
       text-align: center;
     }
+
+    /* Warna latar belakang untuk header tabel */
     th {
       background-color: #dcdcdc;
     }
+
+    /* Gaya opsional untuk footer tabel */
     tfoot {
       text-align: center;
       font-size: 13px;
       margin-top: 10px;
     }
+
+    /* Gaya untuk footer halaman */
     footer {
       text-align: center;
       font-size: 13px;
@@ -70,16 +104,23 @@
     }
   </style>
 </head>
+
 <body>
+  <!-- Bagian tubuh halaman -->
 
   <header>
+    <!-- Bagian atas halaman berisi logo dan judul -->
     <img src="logo kabupaten serang.png" alt="Logo Kabupaten Serang">
+    <!-- Menampilkan logo Kabupaten Serang -->
     <h1>SISTEM INFORMASI STATISTIK</h1>
     <h2>KABUPATEN SERANG</h2>
   </header>
 
   <div class="container">
+    <!-- Pembungkus utama untuk sidebar dan konten -->
+
     <div class="sidebar">
+      <!-- Menu navigasi samping kiri -->
       <p>Penduduk</p>
       <p>Geografi dan Iklim</p>
       <p>Pemerintahan</p>
@@ -90,9 +131,11 @@
     </div>
 
     <div class="content">
+      <!-- Bagian utama halaman, menampilkan tabel data -->
       <h3 style="text-align:center;">Tabel Penduduk</h3>
       <table>
         <thead>
+          <!-- Header kolom tabel -->
           <tr>
             <th>Kecamatan</th>
             <th>Luas Wilayah (km²)</th>
@@ -100,7 +143,9 @@
             <th>Kepadatan Penduduk (jiwa/km²)</th>
           </tr>
         </thead>
+
         <tbody>
+          <!-- Isi data tabel -->
           <tr><td>Anyar</td><td>55,31</td><td>51.280</td><td>926,99</td></tr>
           <tr><td>Binuang</td><td>49,21</td><td>46.850</td><td>952,80</td></tr>
           <tr><td>Bojonegara</td><td>43,22</td><td>59.300</td><td>1.372,35</td></tr>
@@ -120,9 +165,11 @@
   </div>
 
   <footer>
+    <!-- Bagian bawah halaman berisi informasi kontak -->
     Pemerintah Kabupaten Serang<br>
     Jl. Veteran No.1, Serang, Provinsi Banten | Telp: (0254) 200555
   </footer>
 
 </body>
+
 </html>
